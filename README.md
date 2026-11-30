@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [crazy-max/swarm-cronjob](https://github.com/crazy-max/swarm-cronjob) - Create jobs on a time-based schedule on Docker Swarm (1 day ago)
+- [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule (1 day ago)
+- [crazy-max/ghaction-xgo](https://github.com/crazy-max/ghaction-xgo) - GitHub Action for xgo, a Golang CGO cross compiler (1 day ago)
 - [crazy-max/xgo](https://github.com/crazy-max/xgo) - Go CGO cross compiler (1 day ago)
-- [crazy-max/docker-osxcross](https://github.com/crazy-max/docker-osxcross) - MacOSX cross toolchain as Docker image (1 day ago)
 - [crazy-max/goxx](https://github.com/crazy-max/goxx) - Go CGO cross-compiler Docker image (1 day ago)
-- [crazy-max/gotestlist](https://github.com/crazy-max/gotestlist) - List tests in the given Go packages (1 day ago)
+- [crazy-max/swarm-cronjob](https://github.com/crazy-max/swarm-cronjob) - Create jobs on a time-based schedule on Docker Swarm (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [crazy-max/docker-osxcross](https://github.com/crazy-max/docker-osxcross) ([26.5-r1](https://github.com/crazy-max/docker-osxcross/releases/tag/26.5-r1), 1 day ago) - MacOSX cross toolchain as Docker image
-- [crazy-max/cron](https://github.com/crazy-max/cron) ([v3.2.0](https://github.com/crazy-max/cron/releases/tag/v3.2.0), 1 day ago) - Cron library for go
-- [crazy-max/docker-qbittorrent](https://github.com/crazy-max/docker-qbittorrent) ([5.3.1-r0](https://github.com/crazy-max/docker-qbittorrent/releases/tag/5.3.1-r0), 1 day ago) - qBittorrent Docker image
-- [opencontainers/runc](https://github.com/opencontainers/runc) ([v1.6.0](https://github.com/opencontainers/runc/releases/tag/v1.6.0), 2 days ago) - CLI tool for spawning and running containers according to the OCI specification
-- [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ([1.11.8](https://github.com/nginx-proxy/nginx-proxy/releases/tag/1.11.8), 2 days ago) - Automated Nginx Reverse Proxy for Docker
+- [crazy-max/docker-osxcross](https://github.com/crazy-max/docker-osxcross) ([26.5-r1](https://github.com/crazy-max/docker-osxcross/releases/tag/26.5-r1), 2 days ago) - MacOSX cross toolchain as Docker image
+- [crazy-max/cron](https://github.com/crazy-max/cron) ([v3.2.0](https://github.com/crazy-max/cron/releases/tag/v3.2.0), 2 days ago) - Cron library for go
+- [crazy-max/docker-qbittorrent](https://github.com/crazy-max/docker-qbittorrent) ([5.3.1-r0](https://github.com/crazy-max/docker-qbittorrent/releases/tag/5.3.1-r0), 2 days ago) - qBittorrent Docker image
+- [opencontainers/runc](https://github.com/opencontainers/runc) ([v1.6.0](https://github.com/opencontainers/runc/releases/tag/v1.6.0), 3 days ago) - CLI tool for spawning and running containers according to the OCI specification
+- [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ([1.11.8](https://github.com/nginx-proxy/nginx-proxy/releases/tag/1.11.8), 3 days ago) - Automated Nginx Reverse Proxy for Docker
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
