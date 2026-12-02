@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule (1 day ago)
+- [crazy-max/gonfig](https://github.com/crazy-max/gonfig) - Lightweight config handling for Go (1 day ago)
+- [crazy-max/ghaction-container-scan](https://github.com/crazy-max/ghaction-container-scan) - GitHub Action to check for vulnerabilities in your container image (1 day ago)
+- [docker/docs](https://github.com/docker/docs) - Source repo for Docker's Documentation (1 day ago)
 - [docker/github-builder](https://github.com/docker/github-builder) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images (1 day ago)
-- [tonistiigi/go-actions-cache](https://github.com/tonistiigi/go-actions-cache) -  (1 day ago)
-- [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) - Toolkit for Docker (GitHub) Actions (1 day ago)
-- [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [crazy-max/docker-osxcross](https://github.com/crazy-max/docker-osxcross) ([26.5-r1](https://github.com/crazy-max/docker-osxcross/releases/tag/26.5-r1), 3 days ago) - MacOSX cross toolchain as Docker image
-- [crazy-max/cron](https://github.com/crazy-max/cron) ([v3.2.0](https://github.com/crazy-max/cron/releases/tag/v3.2.0), 3 days ago) - Cron library for go
-- [crazy-max/docker-qbittorrent](https://github.com/crazy-max/docker-qbittorrent) ([5.3.1-r0](https://github.com/crazy-max/docker-qbittorrent/releases/tag/5.3.1-r0), 3 days ago) - qBittorrent Docker image
-- [opencontainers/runc](https://github.com/opencontainers/runc) ([v1.6.0](https://github.com/opencontainers/runc/releases/tag/v1.6.0), 4 days ago) - CLI tool for spawning and running containers according to the OCI specification
-- [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ([1.11.8](https://github.com/nginx-proxy/nginx-proxy/releases/tag/1.11.8), 4 days ago) - Automated Nginx Reverse Proxy for Docker
+- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([@sigstore/oci@0.8.1](https://github.com/sigstore/sigstore-js/releases/tag/%40sigstore/oci%400.8.1), 1 day ago) - Code-signing for npm packages
+- [crazy-max/gonfig](https://github.com/crazy-max/gonfig) ([v0.11.0](https://github.com/crazy-max/gonfig/releases/tag/v0.11.0), 1 day ago) - Lightweight config handling for Go
+- [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin) ([26.11.0](https://github.com/mc1arke/sonarqube-community-branch-plugin/releases/tag/26.11.0), 1 day ago) - A plugin that allows branch analysis and pull request decoration in the Community version of Sonarqube
+- [docker/github-builder](https://github.com/docker/github-builder) ([v1.21.0](https://github.com/docker/github-builder/releases/tag/v1.21.0), 1 day ago) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images
+- [crazy-max/docker-osxcross](https://github.com/crazy-max/docker-osxcross) ([26.5-r1](https://github.com/crazy-max/docker-osxcross/releases/tag/26.5-r1), 4 days ago) - MacOSX cross toolchain as Docker image
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
