@@ -3,10 +3,10 @@
 #### 👷 Check out what I'm currently working on
 
 - [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule (1 day ago)
-- [crazy-max/gonfig](https://github.com/crazy-max/gonfig) - Lightweight config handling for Go (1 day ago)
-- [crazy-max/ghaction-container-scan](https://github.com/crazy-max/ghaction-container-scan) - GitHub Action to check for vulnerabilities in your container image (1 day ago)
-- [docker/docs](https://github.com/docker/docs) - Source repo for Docker's Documentation (1 day ago)
 - [docker/github-builder](https://github.com/docker/github-builder) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images (1 day ago)
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) - Toolkit for Docker (GitHub) Actions (1 day ago)
+- [tonistiigi/go-actions-cache](https://github.com/tonistiigi/go-actions-cache) -  (1 day ago)
+- [crazy-max/gonfig](https://github.com/crazy-max/gonfig) - Lightweight config handling for Go (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([@sigstore/oci@0.8.1](https://github.com/sigstore/sigstore-js/releases/tag/%40sigstore/oci%400.8.1), 1 day ago) - Code-signing for npm packages
-- [crazy-max/gonfig](https://github.com/crazy-max/gonfig) ([v0.11.0](https://github.com/crazy-max/gonfig/releases/tag/v0.11.0), 1 day ago) - Lightweight config handling for Go
-- [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin) ([26.11.0](https://github.com/mc1arke/sonarqube-community-branch-plugin/releases/tag/26.11.0), 1 day ago) - A plugin that allows branch analysis and pull request decoration in the Community version of Sonarqube
-- [docker/github-builder](https://github.com/docker/github-builder) ([v1.21.0](https://github.com/docker/github-builder/releases/tag/v1.21.0), 1 day ago) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images
-- [crazy-max/docker-osxcross](https://github.com/crazy-max/docker-osxcross) ([26.5-r1](https://github.com/crazy-max/docker-osxcross/releases/tag/26.5-r1), 4 days ago) - MacOSX cross toolchain as Docker image
+- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.168.1](https://github.com/docker/docker-agent/releases/tag/v1.168.1), 1 day ago) - AI Agent Builder and Runtime by Docker Engineering
+- [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) ([158.0.8127.107-1](https://github.com/ungoogled-software/ungoogled-chromium/releases/tag/158.0.8127.107-1), 1 day ago) - Google Chromium, sans integration with Google
+- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([@sigstore/tuf@5.0.2](https://github.com/sigstore/sigstore-js/releases/tag/%40sigstore/tuf%405.0.2), 1 day ago) - Code-signing for npm packages
+- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ([v1.0.1](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.1), 1 day ago) - Network-wide ads & trackers blocking DNS server
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.110.0](https://github.com/docker/actions-toolkit/releases/tag/v0.110.0), 1 day ago) - Toolkit for Docker (GitHub) Actions
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
