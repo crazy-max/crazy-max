@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
-- [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule (2 days ago)
-- [docker/github-builder](https://github.com/docker/github-builder) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images (2 days ago)
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) - Toolkit for Docker (GitHub) Actions (2 days ago)
-- [tonistiigi/go-actions-cache](https://github.com/tonistiigi/go-actions-cache) -  (2 days ago)
+- [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
+- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (2 days ago)
+- [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule (3 days ago)
+- [docker/github-builder](https://github.com/docker/github-builder) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images (3 days ago)
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) - Toolkit for Docker (GitHub) Actions (3 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [regclient/regclient](https://github.com/regclient/regclient) ([v0.12.0](https://github.com/regclient/regclient/releases/tag/v0.12.0), 1 day ago) - Docker and OCI Registry Client in Go and tooling using those libraries.
-- [RocketChat/Rocket.Chat.Electron](https://github.com/RocketChat/Rocket.Chat.Electron) ([4.19.5](https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/4.19.5), 1 day ago) - Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.
-- [oliverschwendener/ueli](https://github.com/oliverschwendener/ueli) ([v9.29.2](https://github.com/oliverschwendener/ueli/releases/tag/v9.29.2), 1 day ago) - Cross-Platform Keystroke Launcher
-- [distribution/distribution](https://github.com/distribution/distribution) ([v3.1.3](https://github.com/distribution/distribution/releases/tag/v3.1.3), 1 day ago) - The toolkit to pack, ship, store, and deliver container content
-- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ([9.1.0](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.0), 1 day ago) - Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.
+- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ([8.5.6](https://github.com/RocketChat/Rocket.Chat/releases/tag/8.5.6), 1 day ago) - Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.
+- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.170.1](https://github.com/docker/docker-agent/releases/tag/v1.170.1), 1 day ago) - AI Agent Builder and Runtime by Docker Engineering
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.4](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.4), 1 day ago) - Release engineering, simplified
+- [regclient/regclient](https://github.com/regclient/regclient) ([v0.12.0](https://github.com/regclient/regclient/releases/tag/v0.12.0), 2 days ago) - Docker and OCI Registry Client in Go and tooling using those libraries.
+- [RocketChat/Rocket.Chat.Electron](https://github.com/RocketChat/Rocket.Chat.Electron) ([4.19.5](https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/4.19.5), 2 days ago) - Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
