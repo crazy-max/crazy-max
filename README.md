@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [docker/packaging](https://github.com/docker/packaging) - Docker Packaging (deb, rpm, static) (1 day ago)
-- [docker/buildkit-syft-scanner](https://github.com/docker/buildkit-syft-scanner) - BuildKit Syft scanner (1 day ago)
-- [crazy-max/ghaction-virustotal](https://github.com/crazy-max/ghaction-virustotal) - GitHub Action to upload and scan files with VirusTotal (1 day ago)
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (2 days ago)
-- [crazy-max/.github](https://github.com/crazy-max/.github) -  (2 days ago)
+- [crazy-max/gohealthchecks](https://github.com/crazy-max/gohealthchecks) - Go client library for accessing the Healthchecks API (today)
+- [crazy-max/undock](https://github.com/crazy-max/undock) - Extract contents of a container image in a local folder (today)
+- [crazy-max/swarm-cronjob](https://github.com/crazy-max/swarm-cronjob) - Create jobs on a time-based schedule on Docker Swarm (today)
+- [crazy-max/gotestlist](https://github.com/crazy-max/gotestlist) - List tests in the given Go packages (today)
+- [crazy-max/gopls-analyzers](https://github.com/crazy-max/gopls-analyzers) - Run gopls analyzers with a single go vet-compatible tool (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [distribution/distribution](https://github.com/distribution/distribution) ([v3.1.4](https://github.com/distribution/distribution/releases/tag/v3.1.4), 1 day ago) - The toolkit to pack, ship, store, and deliver container content
-- [crazy-max/ghaction-virustotal](https://github.com/crazy-max/ghaction-virustotal) ([v5.1.0](https://github.com/crazy-max/ghaction-virustotal/releases/tag/v5.1.0), 1 day ago) - GitHub Action to upload and scan files with VirusTotal
-- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ([v1.0.2](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.2), 2 days ago) - Network-wide ads & trackers blocking DNS server
-- [crazy-max/ghaction-upx](https://github.com/crazy-max/ghaction-upx) ([v4.1.0](https://github.com/crazy-max/ghaction-upx/releases/tag/v4.1.0), 2 days ago) - GitHub Action for UPX, the Ultimate Packer for eXecutables
-- [crazy-max/ghaction-import-gpg](https://github.com/crazy-max/ghaction-import-gpg) ([v7.1.0](https://github.com/crazy-max/ghaction-import-gpg/releases/tag/v7.1.0), 2 days ago) - GitHub Action to import a GPG key
+- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.1](https://github.com/goreleaser/nfpm/releases/tag/v2.49.1), 1 day ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
+- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([sigstore@5.0.2](https://github.com/sigstore/sigstore-js/releases/tag/sigstore%405.0.2), 1 day ago) - Code-signing for npm packages
+- [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) ([159.0.8154.58-1](https://github.com/ungoogled-software/ungoogled-chromium/releases/tag/159.0.8154.58-1), 1 day ago) - Google Chromium, sans integration with Google
+- [docker/docker-credential-helpers](https://github.com/docker/docker-credential-helpers) ([v0.9.14](https://github.com/docker/docker-credential-helpers/releases/tag/v0.9.14), 1 day ago) - Programs to keep Docker login credentials safe by storing in platform keystores
+- [distribution/distribution](https://github.com/distribution/distribution) ([v3.1.4](https://github.com/distribution/distribution/releases/tag/v3.1.4), 2 days ago) - The toolkit to pack, ship, store, and deliver container content
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
