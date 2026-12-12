@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) - Toolkit for Docker (GitHub) Actions (1 day ago)
-- [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
-- [moby/moby](https://github.com/moby/moby) - The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems (1 day ago)
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
-- [crazy-max/gohealthchecks](https://github.com/crazy-max/gohealthchecks) - Go client library for accessing the Healthchecks API (1 day ago)
+- [docker/bake-action](https://github.com/docker/bake-action) - GitHub Action to use Docker Buildx Bake as a high-level build command (1 day ago)
+- [docker/login-action](https://github.com/docker/login-action) - GitHub Action to login against a Docker registry (1 day ago)
+- [docker/setup-buildx-action](https://github.com/docker/setup-buildx-action) - GitHub Action to set up Docker Buildx (1 day ago)
+- [docker/setup-docker-action](https://github.com/docker/setup-docker-action) - GitHub Action to set up (download and install) Docker CE (1 day ago)
+- [docker/setup-qemu-action](https://github.com/docker/setup-qemu-action) - GitHub Action to install QEMU static binaries (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [moby/moby](https://github.com/moby/moby) ([docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2), 1 day ago) - The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
-- [moby/buildkit](https://github.com/moby/buildkit) ([v0.35.2](https://github.com/moby/buildkit/releases/tag/v0.35.2), 1 day ago) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.6](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.6), 1 day ago) - Release engineering, simplified
-- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.171.0](https://github.com/docker/docker-agent/releases/tag/v1.171.0), 1 day ago) - AI Agent Builder and Runtime by Docker Engineering
-- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.1](https://github.com/goreleaser/nfpm/releases/tag/v2.49.1), 2 days ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
+- [compose-spec/compose-go](https://github.com/compose-spec/compose-go) ([v2.18.0](https://github.com/compose-spec/compose-go/releases/tag/v2.18.0), 1 day ago) - Reference library for parsing and loading Compose YAML files
+- [jenkinsci/rocketchatnotifier-plugin](https://github.com/jenkinsci/rocketchatnotifier-plugin) ([v2.3.0](https://github.com/jenkinsci/rocketchatnotifier-plugin/releases/tag/v2.3.0), 1 day ago) - Rocket Chat Notification Plugin for Jenkins
+- [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ([1.11.9](https://github.com/nginx-proxy/nginx-proxy/releases/tag/1.11.9), 1 day ago) - Automated Nginx Reverse Proxy for Docker
+- [moby/sys](https://github.com/moby/sys) ([sequential/v0.8.0](https://github.com/moby/sys/releases/tag/sequential/v0.8.0), 2 days ago)
+- [moby/moby](https://github.com/moby/moby) ([docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2), 2 days ago) - The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
