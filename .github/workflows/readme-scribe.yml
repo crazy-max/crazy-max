@@ -16,12 +16,13 @@ on:
       - 'master'
 
 env:
-  GO_VERSION: 1.26
-  MARKSCRIBE_REF: dev
+  GO_VERSION: "1.26"
+  # renovate: datasource=go depName=github.com/crazy-max/markscribe
+  MARKSCRIBE_VERSION: "v0.6.0"
 
 jobs:
   readme-scribe:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: write # required to push changes back to the repo
     steps:
@@ -38,7 +39,7 @@ jobs:
         name: Install markscribe
         run: |
           set -ex
-          go install github.com/crazy-max/markscribe@${{ env.MARKSCRIBE_REF }}
+          go install github.com/crazy-max/markscribe@${{ env.MARKSCRIBE_VERSION }}
         env:
           GOPROXY: direct
       -
