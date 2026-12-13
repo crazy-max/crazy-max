@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) - Your personal markdown scribe with template-engine and Git(Hub) & RSS powers 📜 (today)
+- [crazy-max/diun](https://github.com/crazy-max/diun) - Receive notifications when an image is updated on a Docker registry (today)
 - [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) - Matomo (formerly Piwik) Docker image (1 day ago)
 - [crazy-max/docker-flarum](https://github.com/crazy-max/docker-flarum) - Flarum Docker image (1 day ago)
 - [crazy-max/docker-fail2ban](https://github.com/crazy-max/docker-fail2ban) - Fail2ban Docker image (1 day ago)
-- [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) - GitHub Linguist Docker image (1 day ago)
-- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) - Unbound Docker image (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
+- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) ([v0.6.0](https://github.com/crazy-max/markscribe/releases/tag/v0.6.0), today) - Your personal markdown scribe with template-engine and Git(Hub) & RSS powers 📜
 - [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) ([5.14.3-r0](https://github.com/crazy-max/docker-matomo/releases/tag/5.14.3-r0), 1 day ago) - Matomo (formerly Piwik) Docker image
 - [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) ([9.8.2-r0](https://github.com/crazy-max/docker-linguist/releases/tag/9.8.2-r0), 1 day ago) - GitHub Linguist Docker image
 - [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.2](https://github.com/goreleaser/nfpm/releases/tag/v2.49.2), 1 day ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
 - [compose-spec/compose-go](https://github.com/compose-spec/compose-go) ([v2.18.0](https://github.com/compose-spec/compose-go/releases/tag/v2.18.0), 2 days ago) - Reference library for parsing and loading Compose YAML files
-- [jenkinsci/rocketchatnotifier-plugin](https://github.com/jenkinsci/rocketchatnotifier-plugin) ([v2.3.0](https://github.com/jenkinsci/rocketchatnotifier-plugin/releases/tag/v2.3.0), 2 days ago) - Rocket Chat Notification Plugin for Jenkins
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
