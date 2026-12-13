@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [docker/bake-action](https://github.com/docker/bake-action) - GitHub Action to use Docker Buildx Bake as a high-level build command (1 day ago)
-- [docker/login-action](https://github.com/docker/login-action) - GitHub Action to login against a Docker registry (1 day ago)
-- [docker/setup-buildx-action](https://github.com/docker/setup-buildx-action) - GitHub Action to set up Docker Buildx (1 day ago)
-- [docker/setup-docker-action](https://github.com/docker/setup-docker-action) - GitHub Action to set up (download and install) Docker CE (1 day ago)
-- [docker/setup-qemu-action](https://github.com/docker/setup-qemu-action) - GitHub Action to install QEMU static binaries (1 day ago)
+- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) - Matomo (formerly Piwik) Docker image (1 day ago)
+- [crazy-max/docker-flarum](https://github.com/crazy-max/docker-flarum) - Flarum Docker image (1 day ago)
+- [crazy-max/docker-fail2ban](https://github.com/crazy-max/docker-fail2ban) - Fail2ban Docker image (1 day ago)
+- [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) - GitHub Linguist Docker image (1 day ago)
+- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) - Unbound Docker image (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [compose-spec/compose-go](https://github.com/compose-spec/compose-go) ([v2.18.0](https://github.com/compose-spec/compose-go/releases/tag/v2.18.0), 1 day ago) - Reference library for parsing and loading Compose YAML files
-- [jenkinsci/rocketchatnotifier-plugin](https://github.com/jenkinsci/rocketchatnotifier-plugin) ([v2.3.0](https://github.com/jenkinsci/rocketchatnotifier-plugin/releases/tag/v2.3.0), 1 day ago) - Rocket Chat Notification Plugin for Jenkins
-- [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ([1.11.9](https://github.com/nginx-proxy/nginx-proxy/releases/tag/1.11.9), 1 day ago) - Automated Nginx Reverse Proxy for Docker
-- [moby/sys](https://github.com/moby/sys) ([sequential/v0.8.0](https://github.com/moby/sys/releases/tag/sequential/v0.8.0), 2 days ago)
-- [moby/moby](https://github.com/moby/moby) ([docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2), 2 days ago) - The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
+- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) ([5.14.3-r0](https://github.com/crazy-max/docker-matomo/releases/tag/5.14.3-r0), 1 day ago) - Matomo (formerly Piwik) Docker image
+- [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) ([9.8.2-r0](https://github.com/crazy-max/docker-linguist/releases/tag/9.8.2-r0), 1 day ago) - GitHub Linguist Docker image
+- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.2](https://github.com/goreleaser/nfpm/releases/tag/v2.49.2), 1 day ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
+- [compose-spec/compose-go](https://github.com/compose-spec/compose-go) ([v2.18.0](https://github.com/compose-spec/compose-go/releases/tag/v2.18.0), 2 days ago) - Reference library for parsing and loading Compose YAML files
+- [jenkinsci/rocketchatnotifier-plugin](https://github.com/jenkinsci/rocketchatnotifier-plugin) ([v2.3.0](https://github.com/jenkinsci/rocketchatnotifier-plugin/releases/tag/v2.3.0), 2 days ago) - Rocket Chat Notification Plugin for Jenkins
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
