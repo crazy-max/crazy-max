@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) - Your personal markdown scribe with template-engine and Git(Hub) & RSS powers 📜 (today)
-- [crazy-max/.github](https://github.com/crazy-max/.github) -  (today)
-- [crazy-max/diun](https://github.com/crazy-max/diun) - Receive notifications when an image is updated on a Docker registry (today)
-- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) - Matomo (formerly Piwik) Docker image (1 day ago)
-- [crazy-max/docker-flarum](https://github.com/crazy-max/docker-flarum) - Flarum Docker image (1 day ago)
+- [crazy-max/geoip-updater](https://github.com/crazy-max/geoip-updater) - Download and update MaxMind's GeoIP2 databases on a time-based schedule (1 day ago)
+- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) - Render Markdown templates with GitHub and RSS data (1 day ago)
+- [crazy-max/echo-ipfilter](https://github.com/crazy-max/echo-ipfilter) - Middleware that provides ipfilter support for echo framework (1 day ago)
+- [crazy-max/cron](https://github.com/crazy-max/cron) - Cron library for go (1 day ago)
+- [crazy-max/.github](https://github.com/crazy-max/.github) -  (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) ([v0.6.0](https://github.com/crazy-max/markscribe/releases/tag/v0.6.0), today) - Your personal markdown scribe with template-engine and Git(Hub) & RSS powers 📜
-- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) ([5.14.3-r0](https://github.com/crazy-max/docker-matomo/releases/tag/5.14.3-r0), 1 day ago) - Matomo (formerly Piwik) Docker image
-- [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) ([9.8.2-r0](https://github.com/crazy-max/docker-linguist/releases/tag/9.8.2-r0), 1 day ago) - GitHub Linguist Docker image
-- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.2](https://github.com/goreleaser/nfpm/releases/tag/v2.49.2), 1 day ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
-- [compose-spec/compose-go](https://github.com/compose-spec/compose-go) ([v2.18.0](https://github.com/compose-spec/compose-go/releases/tag/v2.18.0), 2 days ago) - Reference library for parsing and loading Compose YAML files
+- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) ([v0.7.0](https://github.com/crazy-max/markscribe/releases/tag/v0.7.0), 1 day ago) - Render Markdown templates with GitHub and RSS data
+- [crazy-max/echo-ipfilter](https://github.com/crazy-max/echo-ipfilter) ([v2.0.0](https://github.com/crazy-max/echo-ipfilter/releases/tag/v2.0.0), 1 day ago) - Middleware that provides ipfilter support for echo framework
+- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) ([5.14.3-r0](https://github.com/crazy-max/docker-matomo/releases/tag/5.14.3-r0), 2 days ago) - Matomo (formerly Piwik) Docker image
+- [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) ([9.8.2-r0](https://github.com/crazy-max/docker-linguist/releases/tag/9.8.2-r0), 2 days ago) - GitHub Linguist Docker image
+- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.2](https://github.com/goreleaser/nfpm/releases/tag/v2.49.2), 2 days ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
