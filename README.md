@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [crazy-max/geoip-updater](https://github.com/crazy-max/geoip-updater) - Download and update MaxMind's GeoIP2 databases on a time-based schedule (1 day ago)
-- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) - Render Markdown templates with GitHub and RSS data (1 day ago)
-- [crazy-max/echo-ipfilter](https://github.com/crazy-max/echo-ipfilter) - Middleware that provides ipfilter support for echo framework (1 day ago)
-- [crazy-max/cron](https://github.com/crazy-max/cron) - Cron library for go (1 day ago)
-- [crazy-max/.github](https://github.com/crazy-max/.github) -  (1 day ago)
+- [crazy-max/ghaction-chocolatey](https://github.com/crazy-max/ghaction-chocolatey) - GitHub Action for Chocolatey, the package manager for Windows (1 day ago)
+- [crazy-max/ghaction-dump-context](https://github.com/crazy-max/ghaction-dump-context) - GitHub Action composite to dump context (1 day ago)
+- [crazy-max/ghaction-dockerhub-mirror](https://github.com/crazy-max/ghaction-dockerhub-mirror) - GitHub Action to mirror a DockerHub repo to another registry (1 day ago)
+- [crazy-max/ghaction-virustotal](https://github.com/crazy-max/ghaction-virustotal) - GitHub Action to upload and scan files with VirusTotal (1 day ago)
+- [crazy-max/ghaction-upx](https://github.com/crazy-max/ghaction-upx) - GitHub Action for UPX, the Ultimate Packer for eXecutables (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) ([v0.7.0](https://github.com/crazy-max/markscribe/releases/tag/v0.7.0), 1 day ago) - Render Markdown templates with GitHub and RSS data
-- [crazy-max/echo-ipfilter](https://github.com/crazy-max/echo-ipfilter) ([v2.0.0](https://github.com/crazy-max/echo-ipfilter/releases/tag/v2.0.0), 1 day ago) - Middleware that provides ipfilter support for echo framework
-- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) ([5.14.3-r0](https://github.com/crazy-max/docker-matomo/releases/tag/5.14.3-r0), 2 days ago) - Matomo (formerly Piwik) Docker image
-- [crazy-max/docker-linguist](https://github.com/crazy-max/docker-linguist) ([9.8.2-r0](https://github.com/crazy-max/docker-linguist/releases/tag/9.8.2-r0), 2 days ago) - GitHub Linguist Docker image
-- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) ([v2.49.2](https://github.com/goreleaser/nfpm/releases/tag/v2.49.2), 2 days ago) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.111.0](https://github.com/docker/actions-toolkit/releases/tag/v0.111.0), 1 day ago) - Toolkit for Docker (GitHub) Actions
+- [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin) ([26.12.0](https://github.com/mc1arke/sonarqube-community-branch-plugin/releases/tag/26.12.0), 1 day ago) - A plugin that allows branch analysis and pull request decoration in the Community version of Sonarqube
+- [librenms/librenms](https://github.com/librenms/librenms) ([26.12.0](https://github.com/librenms/librenms/releases/tag/26.12.0), 1 day ago) - Community-based GPL-licensed network monitoring system
+- [RocketChat/Rocket.Chat.Electron](https://github.com/RocketChat/Rocket.Chat.Electron) ([4.20.0](https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/4.20.0), 1 day ago) - Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.
+- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) ([v0.7.0](https://github.com/crazy-max/markscribe/releases/tag/v0.7.0), 2 days ago) - Render Markdown templates with GitHub and RSS data
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
