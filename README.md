@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [crazy-max/ghaction-chocolatey](https://github.com/crazy-max/ghaction-chocolatey) - GitHub Action for Chocolatey, the package manager for Windows (1 day ago)
-- [crazy-max/ghaction-dump-context](https://github.com/crazy-max/ghaction-dump-context) - GitHub Action composite to dump context (1 day ago)
-- [crazy-max/ghaction-dockerhub-mirror](https://github.com/crazy-max/ghaction-dockerhub-mirror) - GitHub Action to mirror a DockerHub repo to another registry (1 day ago)
-- [crazy-max/ghaction-virustotal](https://github.com/crazy-max/ghaction-virustotal) - GitHub Action to upload and scan files with VirusTotal (1 day ago)
-- [crazy-max/ghaction-upx](https://github.com/crazy-max/ghaction-upx) - GitHub Action for UPX, the Ultimate Packer for eXecutables (1 day ago)
+- [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
+- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
+- [docker/github-builder](https://github.com/docker/github-builder) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images (1 day ago)
+- [docker/bake-action](https://github.com/docker/bake-action) - GitHub Action to use Docker Buildx Bake as a high-level build command (1 day ago)
+- [docker/setup-docker-action](https://github.com/docker/setup-docker-action) - GitHub Action to set up (download and install) Docker CE (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.111.0](https://github.com/docker/actions-toolkit/releases/tag/v0.111.0), 1 day ago) - Toolkit for Docker (GitHub) Actions
-- [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin) ([26.12.0](https://github.com/mc1arke/sonarqube-community-branch-plugin/releases/tag/26.12.0), 1 day ago) - A plugin that allows branch analysis and pull request decoration in the Community version of Sonarqube
-- [librenms/librenms](https://github.com/librenms/librenms) ([26.12.0](https://github.com/librenms/librenms/releases/tag/26.12.0), 1 day ago) - Community-based GPL-licensed network monitoring system
-- [RocketChat/Rocket.Chat.Electron](https://github.com/RocketChat/Rocket.Chat.Electron) ([4.20.0](https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/4.20.0), 1 day ago) - Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.
-- [crazy-max/markscribe](https://github.com/crazy-max/markscribe) ([v0.7.0](https://github.com/crazy-max/markscribe/releases/tag/v0.7.0), 2 days ago) - Render Markdown templates with GitHub and RSS data
+- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([sigstore@5.0.3](https://github.com/sigstore/sigstore-js/releases/tag/sigstore%405.0.3), 1 day ago) - Code-signing for npm packages
+- [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) ([v1.4.2](https://github.com/sigstore/sigstore-go/releases/tag/v1.4.2), 1 day ago) - Go library for Sigstore signing and verification
+- [docker/setup-docker-action](https://github.com/docker/setup-docker-action) ([v5.8.0](https://github.com/docker/setup-docker-action/releases/tag/v5.8.0), 1 day ago) - GitHub Action to set up (download and install) Docker CE
+- [librenms/docker](https://github.com/librenms/docker) ([26.12.0-r1](https://github.com/librenms/docker/releases/tag/26.12.0-r1), 1 day ago) - LibreNMS Docker image
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.111.0](https://github.com/docker/actions-toolkit/releases/tag/v0.111.0), 2 days ago) - Toolkit for Docker (GitHub) Actions
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
