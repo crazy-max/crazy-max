@@ -18,7 +18,7 @@ on:
 env:
   GO_VERSION: "1.26"
   # renovate: datasource=go depName=github.com/crazy-max/markscribe
-  MARKSCRIBE_VERSION: "v0.6.0"
+  MARKSCRIBE_VERSION: "v0.7.0"
 
 jobs:
   readme-scribe:
