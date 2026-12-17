@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [docker/build-push-action](https://github.com/docker/build-push-action) - GitHub Action to build and push Docker images with Buildx (1 day ago)
+- [docker/bake-action](https://github.com/docker/bake-action) - GitHub Action to use Docker Buildx Bake as a high-level build command (1 day ago)
+- [docker/login-action](https://github.com/docker/login-action) - GitHub Action to login against a Docker registry (1 day ago)
 - [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
 - [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
-- [docker/github-builder](https://github.com/docker/github-builder) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images (1 day ago)
-- [docker/bake-action](https://github.com/docker/bake-action) - GitHub Action to use Docker Buildx Bake as a high-level build command (1 day ago)
-- [docker/setup-docker-action](https://github.com/docker/setup-docker-action) - GitHub Action to set up (download and install) Docker CE (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([sigstore@5.0.3](https://github.com/sigstore/sigstore-js/releases/tag/sigstore%405.0.3), 1 day ago) - Code-signing for npm packages
-- [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) ([v1.4.2](https://github.com/sigstore/sigstore-go/releases/tag/v1.4.2), 1 day ago) - Go library for Sigstore signing and verification
-- [docker/setup-docker-action](https://github.com/docker/setup-docker-action) ([v5.8.0](https://github.com/docker/setup-docker-action/releases/tag/v5.8.0), 1 day ago) - GitHub Action to set up (download and install) Docker CE
-- [librenms/docker](https://github.com/librenms/docker) ([26.12.0-r1](https://github.com/librenms/docker/releases/tag/26.12.0-r1), 1 day ago) - LibreNMS Docker image
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.111.0](https://github.com/docker/actions-toolkit/releases/tag/v0.111.0), 2 days ago) - Toolkit for Docker (GitHub) Actions
+- [docker/oidc-action](https://github.com/docker/oidc-action) ([v1.4.0](https://github.com/docker/oidc-action/releases/tag/v1.4.0), 1 day ago) - Official OIDC action for authenticating with Docker
+- [librenms/librenms](https://github.com/librenms/librenms) ([26.12.1](https://github.com/librenms/librenms/releases/tag/26.12.1), 1 day ago) - Community-based GPL-licensed network monitoring system
+- [docker/github-builder](https://github.com/docker/github-builder) ([v1.22.0](https://github.com/docker/github-builder/releases/tag/v1.22.0), 1 day ago) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.112.0](https://github.com/docker/actions-toolkit/releases/tag/v0.112.0), 1 day ago) - Toolkit for Docker (GitHub) Actions
+- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([sigstore@5.0.3](https://github.com/sigstore/sigstore-js/releases/tag/sigstore%405.0.3), 2 days ago) - Code-signing for npm packages
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
