@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [tonistiigi/binfmt](https://github.com/tonistiigi/binfmt) - Cross-platform emulator collection distributed with Docker images. (today)
 - [docker/build-push-action](https://github.com/docker/build-push-action) - GitHub Action to build and push Docker images with Buildx (1 day ago)
-- [docker/bake-action](https://github.com/docker/bake-action) - GitHub Action to use Docker Buildx Bake as a high-level build command (1 day ago)
-- [docker/login-action](https://github.com/docker/login-action) - GitHub Action to login against a Docker registry (1 day ago)
+- [docker/setup-qemu-action](https://github.com/docker/setup-qemu-action) - GitHub Action to install QEMU static binaries (1 day ago)
 - [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
+- [moby/sys](https://github.com/moby/sys) -  (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [docker/oidc-action](https://github.com/docker/oidc-action) ([v1.4.0](https://github.com/docker/oidc-action/releases/tag/v1.4.0), 1 day ago) - Official OIDC action for authenticating with Docker
-- [librenms/librenms](https://github.com/librenms/librenms) ([26.12.1](https://github.com/librenms/librenms/releases/tag/26.12.1), 1 day ago) - Community-based GPL-licensed network monitoring system
-- [docker/github-builder](https://github.com/docker/github-builder) ([v1.22.0](https://github.com/docker/github-builder/releases/tag/v1.22.0), 1 day ago) - Official Docker-maintained reusable GitHub Actions workflows to securely build container images
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.112.0](https://github.com/docker/actions-toolkit/releases/tag/v0.112.0), 1 day ago) - Toolkit for Docker (GitHub) Actions
-- [sigstore/sigstore-js](https://github.com/sigstore/sigstore-js) ([sigstore@5.0.3](https://github.com/sigstore/sigstore-js/releases/tag/sigstore%405.0.3), 2 days ago) - Code-signing for npm packages
+- [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) ([159.0.8154.112-1](https://github.com/ungoogled-software/ungoogled-chromium/releases/tag/159.0.8154.112-1), 1 day ago) - Google Chromium, sans integration with Google
+- [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) ([2.0](https://github.com/webhooksite/webhook.site/releases/tag/2.0), 1 day ago) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
+- [sigstore/cosign](https://github.com/sigstore/cosign) ([v3.1.7](https://github.com/sigstore/cosign/releases/tag/v3.1.7), 1 day ago) - Code signing and transparency for containers and binaries
+- [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material) ([9.8.3](https://github.com/squidfunk/mkdocs-material/releases/tag/9.8.3), 1 day ago) - Documentation that simply works
+- [docker/oidc-action](https://github.com/docker/oidc-action) ([v1.4.0](https://github.com/docker/oidc-action/releases/tag/v1.4.0), 2 days ago) - Official OIDC action for authenticating with Docker
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
