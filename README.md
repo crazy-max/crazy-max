@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [tonistiigi/binfmt](https://github.com/tonistiigi/binfmt) - Cross-platform emulator collection distributed with Docker images. (today)
-- [docker/build-push-action](https://github.com/docker/build-push-action) - GitHub Action to build and push Docker images with Buildx (1 day ago)
-- [docker/setup-qemu-action](https://github.com/docker/setup-qemu-action) - GitHub Action to install QEMU static binaries (1 day ago)
-- [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
-- [moby/sys](https://github.com/moby/sys) -  (1 day ago)
+- [crazy-max/docker-rtorrent-rutorrent](https://github.com/crazy-max/docker-rtorrent-rutorrent) - rTorrent and ruTorrent Docker image (1 day ago)
+- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) - Matomo (formerly Piwik) Docker image (1 day ago)
+- [crazy-max/docker-nextcloud](https://github.com/crazy-max/docker-nextcloud) - Nextcloud Docker image (1 day ago)
+- [anonaddy/docker](https://github.com/anonaddy/docker) - AnonAddy Docker image (1 day ago)
+- [crazy-max/gopls-analyzers](https://github.com/crazy-max/gopls-analyzers) - Run gopls analyzers with a single go vet-compatible tool (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) ([159.0.8154.112-1](https://github.com/ungoogled-software/ungoogled-chromium/releases/tag/159.0.8154.112-1), 1 day ago) - Google Chromium, sans integration with Google
-- [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) ([2.0](https://github.com/webhooksite/webhook.site/releases/tag/2.0), 1 day ago) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
-- [sigstore/cosign](https://github.com/sigstore/cosign) ([v3.1.7](https://github.com/sigstore/cosign/releases/tag/v3.1.7), 1 day ago) - Code signing and transparency for containers and binaries
-- [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material) ([9.8.3](https://github.com/squidfunk/mkdocs-material/releases/tag/9.8.3), 1 day ago) - Documentation that simply works
-- [docker/oidc-action](https://github.com/docker/oidc-action) ([v1.4.0](https://github.com/docker/oidc-action/releases/tag/v1.4.0), 2 days ago) - Official OIDC action for authenticating with Docker
+- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.172.0](https://github.com/docker/docker-agent/releases/tag/v1.172.0), 1 day ago) - AI Agent Builder and Runtime by Docker Engineering
+- [crazy-max/docker-rtorrent-rutorrent](https://github.com/crazy-max/docker-rtorrent-rutorrent) ([5.3.29-0.16.29-r0](https://github.com/crazy-max/docker-rtorrent-rutorrent/releases/tag/5.3.29-0.16.29-r0), 1 day ago) - rTorrent and ruTorrent Docker image
+- [crazy-max/docker-nextcloud](https://github.com/crazy-max/docker-nextcloud) ([35.0.4-r0](https://github.com/crazy-max/docker-nextcloud/releases/tag/35.0.4-r0), 1 day ago) - Nextcloud Docker image
+- [crazy-max/docker-matomo](https://github.com/crazy-max/docker-matomo) ([5.14.4-r0](https://github.com/crazy-max/docker-matomo/releases/tag/5.14.4-r0), 1 day ago) - Matomo (formerly Piwik) Docker image
+- [crazy-max/docker-flarum](https://github.com/crazy-max/docker-flarum) ([2.0.2-r1](https://github.com/crazy-max/docker-flarum/releases/tag/2.0.2-r1), 1 day ago) - Flarum Docker image
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
