@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [crazy-max/ghaction-virustotal](https://github.com/crazy-max/ghaction-virustotal) - GitHub Action to upload and scan files with VirusTotal (1 day ago)
-- [crazy-max/ghaction-upx](https://github.com/crazy-max/ghaction-upx) - GitHub Action for UPX, the Ultimate Packer for eXecutables (1 day ago)
-- [crazy-max/ghaction-import-gpg](https://github.com/crazy-max/ghaction-import-gpg) - GitHub Action to import a GPG key (1 day ago)
-- [crazy-max/ghaction-github-status](https://github.com/crazy-max/ghaction-github-status) - GitHub Action to check GitHub Status in your workflow (1 day ago)
-- [crazy-max/ghaction-github-runtime](https://github.com/crazy-max/ghaction-github-runtime) - GitHub Action to expose GitHub runtime to the workflow (1 day ago)
+- [docker/cli-docs-tool](https://github.com/docker/cli-docs-tool) - Utilities to generate (reference) documentation for the docker CLI (1 day ago)
+- [tonistiigi/binfmt](https://github.com/tonistiigi/binfmt) - Cross-platform emulator collection distributed with Docker images. (1 day ago)
+- [moby/policy-helpers](https://github.com/moby/policy-helpers) -  (1 day ago)
+- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
+- [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [anonaddy/docker](https://github.com/anonaddy/docker) ([1.7.5-r0](https://github.com/anonaddy/docker/releases/tag/1.7.5-r0), 1 day ago) - AnonAddy Docker image
-- [pi-hole/docker-pi-hole](https://github.com/pi-hole/docker-pi-hole) ([2026.12.0](https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.12.0), 1 day ago) - The official Pi-hole Docker image from pi-hole.net
-- [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) ([v1.7.5](https://github.com/anonaddy/anonaddy/releases/tag/v1.7.5), 1 day ago) - Anonymous email forwarding
-- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ([9.1.1](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.1), 2 days ago) - Open-source, secure collaboration for defense and government.
-- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.172.0](https://github.com/docker/docker-agent/releases/tag/v1.172.0), 3 days ago) - AI Agent Builder and Runtime by Docker Engineering
+- [dagger/dagger](https://github.com/dagger/dagger) ([v1.0.0](https://github.com/dagger/dagger/releases/tag/v1.0.0), 1 day ago) - Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud
+- [distribution/distribution](https://github.com/distribution/distribution) ([v3.1.5](https://github.com/distribution/distribution/releases/tag/v3.1.5), 1 day ago) - The toolkit to pack, ship, store, and deliver container content
+- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ([v1.0.3](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.3), 1 day ago) - Network-wide ads & trackers blocking DNS server
+- [anonaddy/docker](https://github.com/anonaddy/docker) ([1.7.5-r0](https://github.com/anonaddy/docker/releases/tag/1.7.5-r0), 2 days ago) - AnonAddy Docker image
+- [pi-hole/docker-pi-hole](https://github.com/pi-hole/docker-pi-hole) ([2026.12.0](https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.12.0), 2 days ago) - The official Pi-hole Docker image from pi-hole.net
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
