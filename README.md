@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [crazy-max/docker-samba](https://github.com/crazy-max/docker-samba) - Samba Docker image (1 day ago)
+- [crazy-max/docker-qbittorrent](https://github.com/crazy-max/docker-qbittorrent) - qBittorrent Docker image (1 day ago)
+- [crazy-max/docker-pure-ftpd](https://github.com/crazy-max/docker-pure-ftpd) - Pure-FTPd Docker image with PureDB, MySQL, PostgreSQL and LDAP authentication support (1 day ago)
+- [crazy-max/docker-msmtpd](https://github.com/crazy-max/docker-msmtpd) - Lightweight SMTP relay Docker image using msmtpd (1 day ago)
 - [docker/buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities with BuildKit (1 day ago)
-- [docker/cli-docs-tool](https://github.com/docker/cli-docs-tool) - Utilities to generate (reference) documentation for the docker CLI (1 day ago)
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (1 day ago)
-- [anonaddy/docker](https://github.com/anonaddy/docker) - AnonAddy Docker image (1 day ago)
-- [tonistiigi/binfmt](https://github.com/tonistiigi/binfmt) - Cross-platform emulator collection distributed with Docker images. (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [containerd/containerd](https://github.com/containerd/containerd) ([v2.0.15](https://github.com/containerd/containerd/releases/tag/v2.0.15), 1 day ago) - An open and reliable container runtime
-- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ([8.5.7](https://github.com/RocketChat/Rocket.Chat/releases/tag/8.5.7), 1 day ago) - Open-source, secure collaboration for defense and government.
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7), 1 day ago) - Release engineering, simplified
-- [librenms/docker](https://github.com/librenms/docker) ([26.12.2-r0](https://github.com/librenms/docker/releases/tag/26.12.2-r0), 1 day ago) - LibreNMS Docker image
-- [anonaddy/docker](https://github.com/anonaddy/docker) ([1.7.5-r1](https://github.com/anonaddy/docker/releases/tag/1.7.5-r1), 1 day ago) - AnonAddy Docker image
+- [crazy-max/docker-samba](https://github.com/crazy-max/docker-samba) ([4.23.15-r0](https://github.com/crazy-max/docker-samba/releases/tag/4.23.15-r0), 1 day ago) - Samba Docker image
+- [crazy-max/docker-pure-ftpd](https://github.com/crazy-max/docker-pure-ftpd) ([1.0.55-r0](https://github.com/crazy-max/docker-pure-ftpd/releases/tag/1.0.55-r0), 1 day ago) - Pure-FTPd Docker image with PureDB, MySQL, PostgreSQL and LDAP authentication support
+- [crazy-max/docker-msmtpd](https://github.com/crazy-max/docker-msmtpd) ([1.8.34-r3](https://github.com/crazy-max/docker-msmtpd/releases/tag/1.8.34-r3), 1 day ago) - Lightweight SMTP relay Docker image using msmtpd
+- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.174.0](https://github.com/docker/docker-agent/releases/tag/v1.174.0), 1 day ago) - AI Agent Builder and Runtime by Docker Engineering
+- [containerd/containerd](https://github.com/containerd/containerd) ([v2.0.15](https://github.com/containerd/containerd/releases/tag/v2.0.15), 2 days ago) - An open and reliable container runtime
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
