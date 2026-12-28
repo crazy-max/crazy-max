@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) - Unbound Docker image (2 days ago)
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (3 days ago)
-- [crazy-max/docker-samba](https://github.com/crazy-max/docker-samba) - Samba Docker image (4 days ago)
-- [crazy-max/docker-qbittorrent](https://github.com/crazy-max/docker-qbittorrent) - qBittorrent Docker image (4 days ago)
-- [crazy-max/docker-pure-ftpd](https://github.com/crazy-max/docker-pure-ftpd) - Pure-FTPd Docker image with PureDB, MySQL, PostgreSQL and LDAP authentication support (4 days ago)
+- [crazy-max/docker-rtorrent-rutorrent](https://github.com/crazy-max/docker-rtorrent-rutorrent) - rTorrent and ruTorrent Docker image (1 day ago)
+- [crazy-max/ftpgrab](https://github.com/crazy-max/ftpgrab) - Grab your files periodically from a remote FTP or SFTP server easily (1 day ago)
+- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) - Unbound Docker image (3 days ago)
+- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (4 days ago)
+- [crazy-max/docker-samba](https://github.com/crazy-max/docker-samba) - Samba Docker image (5 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [regclient/regclient](https://github.com/regclient/regclient) ([v0.12.1](https://github.com/regclient/regclient/releases/tag/v0.12.1), 1 day ago) - Docker and OCI Registry Client in Go and tooling using those libraries.
-- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) ([1.26.3-r0](https://github.com/crazy-max/docker-unbound/releases/tag/1.26.3-r0), 2 days ago) - Unbound Docker image
-- [docker/cli-docs-tool](https://github.com/docker/cli-docs-tool) ([v0.12.0](https://github.com/docker/cli-docs-tool/releases/tag/v0.12.0), 3 days ago) - Utilities to generate (reference) documentation for the docker CLI
-- [crazy-max/docker-samba](https://github.com/crazy-max/docker-samba) ([4.23.15-r0](https://github.com/crazy-max/docker-samba/releases/tag/4.23.15-r0), 4 days ago) - Samba Docker image
-- [crazy-max/docker-pure-ftpd](https://github.com/crazy-max/docker-pure-ftpd) ([1.0.55-r0](https://github.com/crazy-max/docker-pure-ftpd/releases/tag/1.0.55-r0), 4 days ago) - Pure-FTPd Docker image with PureDB, MySQL, PostgreSQL and LDAP authentication support
+- [crazy-max/docker-rtorrent-rutorrent](https://github.com/crazy-max/docker-rtorrent-rutorrent) ([5.3.30-0.16.29-r0](https://github.com/crazy-max/docker-rtorrent-rutorrent/releases/tag/5.3.30-0.16.29-r0), 1 day ago) - rTorrent and ruTorrent Docker image
+- [regclient/regclient](https://github.com/regclient/regclient) ([v0.12.1](https://github.com/regclient/regclient/releases/tag/v0.12.1), 2 days ago) - Docker and OCI Registry Client in Go and tooling using those libraries.
+- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) ([1.26.3-r0](https://github.com/crazy-max/docker-unbound/releases/tag/1.26.3-r0), 3 days ago) - Unbound Docker image
+- [docker/cli-docs-tool](https://github.com/docker/cli-docs-tool) ([v0.12.0](https://github.com/docker/cli-docs-tool/releases/tag/v0.12.0), 4 days ago) - Utilities to generate (reference) documentation for the docker CLI
+- [crazy-max/docker-samba](https://github.com/crazy-max/docker-samba) ([4.23.15-r0](https://github.com/crazy-max/docker-samba/releases/tag/4.23.15-r0), 5 days ago) - Samba Docker image
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (8 months ago)
