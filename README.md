@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [anonaddy/docker](https://github.com/anonaddy/docker) - AnonAddy Docker image (1 day ago)
-- [crazy-max/docker-rtorrent-rutorrent](https://github.com/crazy-max/docker-rtorrent-rutorrent) - rTorrent and ruTorrent Docker image (3 days ago)
-- [crazy-max/ftpgrab](https://github.com/crazy-max/ftpgrab) - Grab your files periodically from a remote FTP or SFTP server easily (3 days ago)
-- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) - Unbound Docker image (5 days ago)
-- [moby/buildkit](https://github.com/moby/buildkit) - concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit (6 days ago)
+- [crazy-max/innoextract](https://github.com/crazy-max/innoextract) - A tool to unpack installers created by Inno Setup (1 day ago)
+- [portapps/portapps](https://github.com/portapps/portapps) - 🛰 Collection of portable apps for Windows (1 day ago)
+- [portapps/android-studio-portable](https://github.com/portapps/android-studio-portable) - 🚀 Android Studio portable for Windows (1 day ago)
+- [portapps/caprine-portable](https://github.com/portapps/caprine-portable) - 🚀 Caprine portable for Windows (1 day ago)
+- [portapps/cryptomator-portable](https://github.com/portapps/cryptomator-portable) - 🚀 Cryptomator portable for Windows (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -14,15 +14,15 @@
 - [crazy-max/cs-escalation-controller](https://github.com/crazy-max/cs-escalation-controller) - Escalate CrowdSec bans for repeat offenders
 - [crazy-max/cmk-agent-sync](https://github.com/crazy-max/cmk-agent-sync) - Manage Checkmk Raw agent and plugin deployment over SSH from a declarative manifest
 - [crazy-max/gomod-updates](https://github.com/crazy-max/gomod-updates) - Report available Go module updates, including major-version candidates
-- [crazy-max/docker-spliit](https://github.com/crazy-max/docker-spliit) - Spliit Docker image
+- [crazy-max/innoextract](https://github.com/crazy-max/innoextract) - A tool to unpack installers created by Inno Setup
 
 #### 🚀 Latest releases I've contributed to
 
-- [anonaddy/docker](https://github.com/anonaddy/docker) ([1.7.5-r2](https://github.com/anonaddy/docker/releases/tag/1.7.5-r2), 1 day ago) - AnonAddy Docker image
-- [crazy-max/docker-rtorrent-rutorrent](https://github.com/crazy-max/docker-rtorrent-rutorrent) ([5.3.30-0.16.29-r0](https://github.com/crazy-max/docker-rtorrent-rutorrent/releases/tag/5.3.30-0.16.29-r0), 3 days ago) - rTorrent and ruTorrent Docker image
-- [regclient/regclient](https://github.com/regclient/regclient) ([v0.12.1](https://github.com/regclient/regclient/releases/tag/v0.12.1), 4 days ago) - Docker and OCI Registry Client in Go and tooling using those libraries.
-- [crazy-max/docker-unbound](https://github.com/crazy-max/docker-unbound) ([1.26.3-r0](https://github.com/crazy-max/docker-unbound/releases/tag/1.26.3-r0), 5 days ago) - Unbound Docker image
-- [docker/cli-docs-tool](https://github.com/docker/cli-docs-tool) ([v0.12.0](https://github.com/docker/cli-docs-tool/releases/tag/v0.12.0), 6 days ago) - Utilities to generate (reference) documentation for the docker CLI
+- [dagger/dagger](https://github.com/dagger/dagger) ([sdk/elixir/v1.0.1](https://github.com/dagger/dagger/releases/tag/sdk/elixir/v1.0.1), 1 day ago) - Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud
+- [crazy-max/innoextract](https://github.com/crazy-max/innoextract) ([v1.14.0](https://github.com/crazy-max/innoextract/releases/tag/v1.14.0), 1 day ago) - A tool to unpack installers created by Inno Setup
+- [portapps/.github](https://github.com/portapps/.github) ([v1.5.0](https://github.com/portapps/.github/releases/tag/v1.5.0), 1 day ago) - 🐙 GitHub's org-wide settings
+- [docker/docker-agent](https://github.com/docker/docker-agent) ([v1.175.0](https://github.com/docker/docker-agent/releases/tag/v1.175.0), 1 day ago) - AI Agent Builder and Runtime by Docker Engineering
+- [anonaddy/docker](https://github.com/anonaddy/docker) ([1.7.5-r3](https://github.com/anonaddy/docker/releases/tag/1.7.5-r3), 1 day ago) - AnonAddy Docker image
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (9 months ago)
