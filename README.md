@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [portapps/android-studio-portable](https://github.com/portapps/android-studio-portable) - 🚀 Android Studio portable for Windows (today)
-- [portapps/caprine-portable](https://github.com/portapps/caprine-portable) - 🚀 Caprine portable for Windows (today)
-- [portapps/cryptomator-portable](https://github.com/portapps/cryptomator-portable) - 🚀 Cryptomator portable for Windows (today)
-- [portapps/dbeaver-portable](https://github.com/portapps/dbeaver-portable) - 🚀 DBeaver portable for Windows (today)
-- [portapps/discord-portable](https://github.com/portapps/discord-portable) - 🚀 Discord portable for Windows (today)
+- [crazy-max/ghaction-virustotal](https://github.com/crazy-max/ghaction-virustotal) - GitHub Action to upload and scan files with VirusTotal (1 day ago)
+- [portapps/android-studio-portable](https://github.com/portapps/android-studio-portable) - 🚀 Android Studio portable for Windows (1 day ago)
+- [portapps/caprine-portable](https://github.com/portapps/caprine-portable) - 🚀 Caprine portable for Windows (1 day ago)
+- [portapps/cryptomator-portable](https://github.com/portapps/cryptomator-portable) - 🚀 Cryptomator portable for Windows (1 day ago)
+- [portapps/dbeaver-portable](https://github.com/portapps/dbeaver-portable) - 🚀 DBeaver portable for Windows (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [portapps/cryptomator-portable](https://github.com/portapps/cryptomator-portable) ([1.20.0-18](https://github.com/portapps/cryptomator-portable/releases/tag/1.20.0-18), today) - 🚀 Cryptomator portable for Windows
-- [portapps/ueli-portable](https://github.com/portapps/ueli-portable) ([9.29.2-13](https://github.com/portapps/ueli-portable/releases/tag/9.29.2-13), today) - 🚀 ueli portable for Windows
-- [portapps/smartgit-portable](https://github.com/portapps/smartgit-portable) ([26.2.032-46](https://github.com/portapps/smartgit-portable/releases/tag/26.2.032-46), today) - 🚀 SmartGit portable for Windows 
-- [portapps/dbeaver-portable](https://github.com/portapps/dbeaver-portable) ([26.3.1-53](https://github.com/portapps/dbeaver-portable/releases/tag/26.3.1-53), today) - 🚀 DBeaver portable for Windows
-- [portapps/ungoogled-chromium-portable](https://github.com/portapps/ungoogled-chromium-portable) ([160.0.8195.91-24](https://github.com/portapps/ungoogled-chromium-portable/releases/tag/160.0.8195.91-24), today) - 🚀 Ungoogled Chromium portable for Windows
+- [portapps/cryptomator-portable](https://github.com/portapps/cryptomator-portable) ([1.20.0-18](https://github.com/portapps/cryptomator-portable/releases/tag/1.20.0-18), 1 day ago) - 🚀 Cryptomator portable for Windows
+- [portapps/ueli-portable](https://github.com/portapps/ueli-portable) ([9.29.2-13](https://github.com/portapps/ueli-portable/releases/tag/9.29.2-13), 1 day ago) - 🚀 ueli portable for Windows
+- [portapps/smartgit-portable](https://github.com/portapps/smartgit-portable) ([26.2.032-46](https://github.com/portapps/smartgit-portable/releases/tag/26.2.032-46), 1 day ago) - 🚀 SmartGit portable for Windows 
+- [portapps/dbeaver-portable](https://github.com/portapps/dbeaver-portable) ([26.3.1-53](https://github.com/portapps/dbeaver-portable/releases/tag/26.3.1-53), 1 day ago) - 🚀 DBeaver portable for Windows
+- [portapps/ungoogled-chromium-portable](https://github.com/portapps/ungoogled-chromium-portable) ([160.0.8195.91-24](https://github.com/portapps/ungoogled-chromium-portable/releases/tag/160.0.8195.91-24), 1 day ago) - 🚀 Ungoogled Chromium portable for Windows
 
 #### ❤️ Latest sponsors
 - [Nazar Mokrynskyi](https://github.com/nazar-pc) (9 months ago)
